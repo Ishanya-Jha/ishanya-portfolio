@@ -75,6 +75,11 @@ const projects = [
     theme: "furnisher",
     actions: [
       {
+        label: "Live Demo",
+        url: "https://ishanya-jha.github.io/DG-Interns-Hub/Week-3-Web-Development/frontend/index.html",
+        kind: "live"
+      },
+      {
         label: "View Repository",
         url: "https://github.com/Ishanya-Jha/DG-Interns-Hub/tree/main/Week-3-Web-Development",
         kind: "repo"
@@ -134,54 +139,53 @@ const projects = [
     ]
   },
   {
-    {
-  title: "DG Interns Hub",
-  type: "Full-Stack Job & Internship Portal",
-  description: "A full-stack job and internship platform developed during a 12-week web development internship, featuring job discovery, authentication and application workflows.",
-  features: [
-    "Job search and filtering",
-    "User authentication and protected routes",
-    "Job application workflows",
-    "React frontend and Express REST API"
-  ],
-  stack: ["React", "Vite", "Node.js", "Express", "MongoDB", "JWT"],
-  icon: BriefcaseBusiness,
-  image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000&q=85",
-  theme: "jobs",
-  actions: [
-    {
-      label: "Live Demo",
-      url: "https://dg-week12-client.onrender.com/",
-      kind: "live"
-    },
-    {
-      label: "View Repository",
-      url: "https://github.com/Ishanya-Jha/DG-Interns-Hub",
-      kind: "repo"
-    }
-  ]
-},
+    title: "DG Interns Hub",
+    type: "Full-Stack Job & Internship Portal",
+    description: "A full-stack job and internship platform developed during a 12-week web development internship, featuring job discovery, authentication and application workflows.",
+    features: [
+      "Job search and filtering",
+      "User authentication and protected routes",
+      "Job application workflows",
+      "React frontend and Express REST API"
+    ],
+    stack: ["React", "Vite", "Node.js", "Express", "MongoDB", "JWT"],
+    icon: BriefcaseBusiness,
+    image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000&q=85",
+    theme: "jobs",
+    actions: [
+      {
+        label: "Live Demo",
+        url: "https://dg-week12-client.onrender.com/",
+        kind: "live"
+      },
+      {
+        label: "View Repository",
+        url: "https://github.com/Ishanya-Jha/DG-Interns-Hub",
+        kind: "repo"
+      }
+    ]
+  },
   {
-  title: "ChefKart AI",
-  type: "AI Recipe & Meal Planner",
-  description: "An AI-powered food discovery and meal-planning application combining a web application with a Python AI service.",
-  features: [
-    "AI-assisted recipe discovery",
-    "Meal planning and recommendations",
-    "Gemini API integration"
-  ],
-  stack: ["React", "Vite", "Node.js", "Express", "MongoDB", "FastAPI", "Gemini API"],
-  icon: Sparkles,
-  image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1000&q=85",
-  theme: "chef",
-  actions: [
-    {
-      label: "Live Demo",
-      url: "https://chef-kart-ai.vercel.app",
-      kind: "live"
-    }
-  ]
-},
+    title: "ChefKart AI",
+    type: "AI Recipe & Meal Planner",
+    description: "An AI-powered food discovery and meal-planning application combining a web application with a Python AI service.",
+    features: [
+      "AI-assisted recipe discovery",
+      "Meal planning and recommendations",
+      "Gemini API integration"
+    ],
+    stack: ["React", "Vite", "Node.js", "Express", "MongoDB", "FastAPI", "Gemini API"],
+    icon: Sparkles,
+    image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1000&q=85",
+    theme: "chef",
+    actions: [
+      {
+        label: "Live Demo",
+        url: "https://chef-kart-ai.vercel.app",
+        kind: "live"
+      }
+    ]
+  },
   {
     title: "Personal Portfolio",
     type: "React Portfolio Website",
@@ -326,20 +330,10 @@ function App() {
             </div>
 
             <div className="social-row">
-              <a
-                href={GITHUB}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-              >
+              <a href={GITHUB} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                 <Github />
               </a>
-              <a
-                href={LINKEDIN}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-              >
+              <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                 <Linkedin />
               </a>
               <a href={`mailto:${EMAIL}`} aria-label="Email">
@@ -371,7 +365,6 @@ function App() {
           </a>
         </section>
 
-        {/* Resume section: no embedded PDF preview */}
         <section className="resume-section section-rule" id="resume">
           <div className="resume-heading">
             <SectionHeading
