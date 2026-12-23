@@ -199,8 +199,18 @@ const projects = [
     icon: Laptop,
     image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1000&q=85",
     theme: "portfolio",
-    status: "Publishing soon",
-    actions: []
+    actions: [
+      {
+        label: "Live Demo",
+        url: "https://ishanya-portfolio.vercel.app/",
+        kind: "live"
+      },
+      {
+        label: "View Repository",
+        url: "https://github.com/Ishanya-Jha",
+        kind: "repo"
+      }
+    ]
   }
 ];
 
