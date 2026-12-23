@@ -134,43 +134,54 @@ const projects = [
     ]
   },
   {
-    title: "JobConnect",
-    type: "Full-Stack Job & Internship Portal",
-    description: "A job and internship discovery platform developed iteratively across DG Interns Hub Weeks 7–12.",
-    features: [
-      "Job search and filtering",
-      "Category and work-mode filters",
-      "Bookmarks and application workflow",
-      "React frontend and Express API"
-    ],
-    stack: ["React", "Node.js", "Express", "MongoDB"],
-    icon: BriefcaseBusiness,
-    image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000&q=85",
-    theme: "jobs",
-    actions: [
-      {
-        label: "View Repository",
-        url: "https://github.com/Ishanya-Jha/DG-Interns-Hub/tree/main/Week-7-Web-Development",
-        kind: "repo"
-      }
-    ]
-  },
+    {
+  title: "DG Interns Hub",
+  type: "Full-Stack Job & Internship Portal",
+  description: "A full-stack job and internship platform developed during a 12-week web development internship, featuring job discovery, authentication and application workflows.",
+  features: [
+    "Job search and filtering",
+    "User authentication and protected routes",
+    "Job application workflows",
+    "React frontend and Express REST API"
+  ],
+  stack: ["React", "Vite", "Node.js", "Express", "MongoDB", "JWT"],
+  icon: BriefcaseBusiness,
+  image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000&q=85",
+  theme: "jobs",
+  actions: [
+    {
+      label: "Live Demo",
+      url: "https://dg-week12-client.onrender.com/",
+      kind: "live"
+    },
+    {
+      label: "View Repository",
+      url: "https://github.com/Ishanya-Jha/DG-Interns-Hub",
+      kind: "repo"
+    }
+  ]
+},
   {
-    title: "ChefKart AI",
-    type: "AI Recipe & Meal Planner",
-    description: "An AI-powered food discovery and meal-planning application combining a web application with a Python AI service.",
-    features: [
-      "AI-assisted recipe discovery",
-      "Meal planning and recommendations",
-      "Gemini API integration"
-    ],
-    stack: ["React", "Node.js", "FastAPI", "Gemini"],
-    icon: Sparkles,
-    image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1000&q=85",
-    theme: "chef",
-    status: "In progress",
-    actions: []
-  },
+  title: "ChefKart AI",
+  type: "AI Recipe & Meal Planner",
+  description: "An AI-powered food discovery and meal-planning application combining a web application with a Python AI service.",
+  features: [
+    "AI-assisted recipe discovery",
+    "Meal planning and recommendations",
+    "Gemini API integration"
+  ],
+  stack: ["React", "Vite", "Node.js", "Express", "MongoDB", "FastAPI", "Gemini API"],
+  icon: Sparkles,
+  image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1000&q=85",
+  theme: "chef",
+  actions: [
+    {
+      label: "Live Demo",
+      url: "https://chef-kart-ai.vercel.app",
+      kind: "live"
+    }
+  ]
+},
   {
     title: "Personal Portfolio",
     type: "React Portfolio Website",
